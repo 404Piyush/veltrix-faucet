@@ -4,9 +4,9 @@
   "description": "Veltrix native token faucet API",
   "type": "module",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "check": "node -e \"import('./lib/faucet.js')\""
   },
   "keywords": [],
